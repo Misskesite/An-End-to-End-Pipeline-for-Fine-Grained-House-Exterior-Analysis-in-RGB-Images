@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local development scripts
+*.sh
+
+# External SAM-3 code and checkpoints are intentionally not committed.
+data_annotator/sam3_annotator/sam3/
+data_annotator/pretrained_models/
+
+# Generated annotation datasets and debug outputs
+data_annotator/sam3_box_dataset/
+data_annotator/sam3_box_dataset_smoke/
+**/debug/
+**/runs/*_eval_visual/
+**/eval_visualizations*/
+
+# Keep only the selected publish checkpoint unless intentionally added.
+predictor/runs/*
+!predictor/runs/house_yolo11n_full/
+!predictor/runs/house_yolo11n_full/weights/
+!predictor/runs/house_yolo11n_full/weights/best.pt

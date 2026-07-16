@@ -1,0 +1,27 @@
+# Core numerical and image-processing dependencies
+numpy
+pillow
+opencv-python
+PyYAML
+matplotlib
+
+# Model training and evaluation
+torch
+torchvision
+ultralytics
+
+# Dataset query interface
+langchain
+
+# SAM-3 helper dependencies commonly needed by the vendored SAM-3 code.
+# Install the SAM-3 package itself from data_annotator/sam3_annotator/sam3.
+huggingface_hub
+iopath
+tqdm
+pycocotools
+scikit-image
+scikit-learn
+pandas
+einops
+ftfy
+regex

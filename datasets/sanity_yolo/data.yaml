@@ -1,0 +1,7 @@
+path: .
+train: images/val
+val: images/val
+names:
+  0: door
+  1: garage door
+  2: window
